@@ -15,3 +15,9 @@ scrape_configs:
     scheme: http
     static_configs:
       - targets: ['portal-2-backend.railway.internal:8000']
+
+  # AI service (analytics-edge-ai). /metrics only answers on a *.railway.internal Host.
+  - job_name: 'portal-2-ai'
+    scheme: http
+    static_configs:
+      - targets: ['agent.railway.internal:8000']
